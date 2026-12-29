@@ -2,9 +2,6 @@
 
 # 🚀 MIS Roadmap: The Post-AI Executive Path
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen?style=for-the-badge)
 ![Field](https://img.shields.io/badge/Field-Management_Information_Systems-orange?style=for-the-badge)
